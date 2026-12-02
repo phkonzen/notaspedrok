@@ -2,8 +2,8 @@
 <head>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 <title>NPK - 6.2 Problemas não lineares ‣ Capítulo 6 Aproximação por mínimos quadrados ‣ Matemática numérica I</title>
-<!--Generated on Fri Nov  6 08:33:34 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
-<!--Document created on 6 de novembro de 2026.-->
+<!--Generated on Wed Dec  2 10:52:31 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
+<!--Document created on 2 de dezembro de 2026.-->
 
 <link rel="stylesheet" href="LaTeXML.css" type="text/css">
 <link rel="stylesheet" href="ltx-book.css" type="text/css">
@@ -134,7 +134,7 @@
 </div>
 <div id="p2" class="ltx_para">
 <p class="ltx_p">Um <span class="ltx_text" style="background-color:#FFFF00;">problema não linear de mínimos quadrados consiste em ajustar</span> uma dada função</p>
-<table id="EGx532" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx534" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E31"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -144,7 +144,7 @@
 </tr></tbody>
 </table>
 <p class="ltx_p"><span class="ltx_text" style="background-color:#FFFF00;">que dependa não linearmente dos parâmetros <math id="p2.m1" class="ltx_Math" alttext="\bm{c}=(c_{1},c_{2},\dotsc,c_{m})" display="inline"><mrow><mi mathbackground="#FFFF00">𝒄</mi><mo mathbackground="#FFFF00">=</mo><mrow><mo mathbackground="#FFFF00" stretchy="false">(</mo><msub><mi mathbackground="#FFFF00">c</mi><mn mathbackground="#FFFF00">1</mn></msub><mo mathbackground="#FFFF00">,</mo><msub><mi mathbackground="#FFFF00">c</mi><mn mathbackground="#FFFF00">2</mn></msub><mo mathbackground="#FFFF00">,</mo><mi mathbackground="#FFFF00" mathvariant="normal">…</mi><mo mathbackground="#FFFF00">,</mo><msub><mi mathbackground="#FFFF00">c</mi><mi mathbackground="#FFFF00">m</mi></msub><mo mathbackground="#FFFF00" stretchy="false">)</mo></mrow></mrow></math>, <math id="p2.m2" class="ltx_Math" alttext="m\geq 1" display="inline"><mrow><mi mathbackground="#FFFF00">m</mi><mo mathbackground="#FFFF00">≥</mo><mn mathbackground="#FFFF00">1</mn></mrow></math>, a um dado conjunto de <math id="p2.m3" class="ltx_Math" alttext="n\geq m" display="inline"><mrow><mi mathbackground="#FFFF00">n</mi><mo mathbackground="#FFFF00">≥</mo><mi mathbackground="#FFFF00">m</mi></mrow></math> pontos <math id="p2.m4" class="ltx_Math" alttext="\{(x_{i},y_{i})\}_{i=1}^{n}" display="inline"><msubsup><mrow><mo mathbackground="#FFFF00" stretchy="false">{</mo><mrow><mo mathbackground="#FFFF00" stretchy="false">(</mo><msub><mi mathbackground="#FFFF00">x</mi><mi mathbackground="#FFFF00">i</mi></msub><mo mathbackground="#FFFF00">,</mo><msub><mi mathbackground="#FFFF00">y</mi><mi mathbackground="#FFFF00">i</mi></msub><mo mathbackground="#FFFF00" stretchy="false">)</mo></mrow><mo mathbackground="#FFFF00" stretchy="false">}</mo></mrow><mrow><mi mathbackground="#FFFF00">i</mi><mo mathbackground="#FFFF00">=</mo><mn mathbackground="#FFFF00">1</mn></mrow><mi mathbackground="#FFFF00">n</mi></msubsup></math></span>. Mais especificamente, buscamos resolver o seguinte <span class="ltx_text ltx_font_bold">problema de minimização</span></p>
-<table id="EGx533" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx535" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="eq:prob_nlin_mq"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -155,7 +155,7 @@
 </tr></tbody>
 </table>
 <p class="ltx_p">Aqui, denotaremos por <math id="p2.m5" class="ltx_Math" alttext="r(c\bm{)}:=(r_{1}(\bm{c}),r_{2}(\bm{c}),\dotsc,r_{n}(\bm{c}))" display="inline"><mrow><mrow><mi>r</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>c</mi><mo class="ltx_mathvariant_bold" mathvariant="bold" rspace="0.278em" stretchy="false">)</mo></mrow></mrow><mo rspace="0.278em">:=</mo><mrow><mo stretchy="false">(</mo><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>𝒄</mi><mo stretchy="false">)</mo></mrow></mrow><mo>,</mo><mrow><msub><mi>r</mi><mn>2</mn></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>𝒄</mi><mo stretchy="false">)</mo></mrow></mrow><mo>,</mo><mi mathvariant="normal">…</mi><mo>,</mo><mrow><msub><mi>r</mi><mi>n</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>𝒄</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">)</mo></mrow></mrow></math> o <span class="ltx_text ltx_font_bold">vetor dos resíduos</span> <math id="p2.m6" class="ltx_Math" alttext="r_{i}(\bm{c}):=y_{i}-f(x_{i},\bm{c})" display="inline"><mrow><mrow><msub><mi>r</mi><mi>i</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>𝒄</mi><mo rspace="0.278em" stretchy="false">)</mo></mrow></mrow><mo rspace="0.278em">:=</mo><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><mi>𝒄</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></mrow></math>. Com isso, o problema se resume a encontrar o vetor de parâmetros <math id="p2.m7" class="ltx_Math" alttext="\bm{c}" display="inline"><mi>𝒄</mi></math> que minimiza</p>
-<table id="EGx534" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx536" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E33"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -167,7 +167,7 @@
 </div>
 <div id="p3" class="ltx_para">
 <p class="ltx_p">Tais parâmetros são solução do seguinte sistema de equações</p>
-<table id="EGx535" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx537" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E34"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -178,7 +178,7 @@
 </tr></tbody>
 </table>
 <p class="ltx_p">ou, equivalentemente, da equação</p>
-<table id="EGx536" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx538" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="eq:grad_E"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -188,7 +188,7 @@
 </tr></tbody>
 </table>
 <p class="ltx_p">onde</p>
-<table id="EGx537" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx539" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E36"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -208,7 +208,7 @@
 </div>
 <div id="p4" class="ltx_para">
 <p class="ltx_p">Podemos usar o método de Newton para resolver (<a href="#eq:grad_E" title="In 6.2 Problemas não lineares ‣ Capítulo 6 Aproximação por mínimos quadrados ‣ Matemática numérica I" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.35</span></a>). Para tanto, escolhemos uma aproximação inicial para <math id="p4.m1" class="ltx_Math" alttext="\bm{c}^{(1)}=(c_{1}^{(1)},c_{2}^{(1)},\dotsc,c_{m}^{(1)})" display="inline"><mrow><msup><mi>𝒄</mi><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msup><mo>=</mo><mrow><mo stretchy="false">(</mo><msubsup><mi>c</mi><mn>1</mn><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msubsup><mo>,</mo><msubsup><mi>c</mi><mn>2</mn><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msubsup><mo>,</mo><mi mathvariant="normal">…</mi><mo>,</mo><msubsup><mi>c</mi><mi>m</mi><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msubsup><mo stretchy="false">)</mo></mrow></mrow></math> e iteramos</p>
-<table id="EGx538" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx540" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="eq:mqnl_newton1"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -224,7 +224,7 @@
 </tr></tbody>
 </table>
 <p class="ltx_p">onde <math id="p4.m2" class="ltx_Math" alttext="\delta^{(k)}=(\delta_{1}^{(k)},\delta_{2}^{(k)},\delta_{m}^{(k)})" display="inline"><mrow><msup><mi>δ</mi><mrow><mo stretchy="false">(</mo><mi>k</mi><mo stretchy="false">)</mo></mrow></msup><mo>=</mo><mrow><mo stretchy="false">(</mo><msubsup><mi>δ</mi><mn>1</mn><mrow><mo stretchy="false">(</mo><mi>k</mi><mo stretchy="false">)</mo></mrow></msubsup><mo>,</mo><msubsup><mi>δ</mi><mn>2</mn><mrow><mo stretchy="false">(</mo><mi>k</mi><mo stretchy="false">)</mo></mrow></msubsup><mo>,</mo><msubsup><mi>δ</mi><mi>m</mi><mrow><mo stretchy="false">(</mo><mi>k</mi><mo stretchy="false">)</mo></mrow></msubsup><mo stretchy="false">)</mo></mrow></mrow></math> é a atualização de Newton (ou direção de busca) e <math id="p4.m3" class="ltx_Math" alttext="H_{R}(c):=[h_{p,q}(c)]_{p,q=1}^{m,m}" display="inline"><mrow><mrow><msub><mi>H</mi><mi>R</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>c</mi><mo rspace="0.278em" stretchy="false">)</mo></mrow></mrow><mo rspace="0.278em">:=</mo><msubsup><mrow><mo stretchy="false">[</mo><mrow><msub><mi>h</mi><mrow><mi>p</mi><mo>,</mo><mi>q</mi></mrow></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>c</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">]</mo></mrow><mrow><mrow><mi>p</mi><mo>,</mo><mi>q</mi></mrow><mo>=</mo><mn>1</mn></mrow><mrow><mi>m</mi><mo>,</mo><mi>m</mi></mrow></msubsup></mrow></math> é a matriz hessiana, cujos elementos são</p>
-<table id="EGx539" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx541" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E39"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -242,7 +242,7 @@ q}}\frac{\partial r_{i}}{\partial c_{p}}+r_{i}\frac{\partial^{2}r_{i}}{%
 </h6>
 <div id="Thmex1.p1" class="ltx_para">
 <p class="ltx_p">Consideremos o problema de ajustar, no sentido de mínimos quadrados, a função</p>
-<table id="EGx540" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx542" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E40"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -282,7 +282,7 @@ q}}\frac{\partial r_{i}}{\partial c_{p}}+r_{i}\frac{\partial^{2}r_{i}}{%
 </div>
 <div id="Thmex1.p2" class="ltx_para">
 <p class="ltx_p">Aqui, vamos utilizar a iteração de Newton para o problema de mínimos quadrados, i.e. a iteração dada em (<a href="#eq:mqnl_newton1" title="In 6.2 Problemas não lineares ‣ Capítulo 6 Aproximação por mínimos quadrados ‣ Matemática numérica I" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.37</span></a>)-(<a href="#eq:mqnl_newton2" title="In 6.2 Problemas não lineares ‣ Capítulo 6 Aproximação por mínimos quadrados ‣ Matemática numérica I" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.38</span></a>). Para tanto, para cada <math id="Thmex1.p2.m1" class="ltx_Math" alttext="i=1,2,3,4" display="inline"><mrow><mi>i</mi><mo>=</mo><mn>1,2,3,4</mn></mrow></math>, precisamos das seguintes derivadas parciais do resíduo <math id="Thmex1.p2.m2" class="ltx_Math" alttext="r_{i}(c):=y_{i}-c_{1}e^{c_{2}x_{i}}" display="inline"><mrow><mrow><msub><mi>r</mi><mi>i</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>c</mi><mo rspace="0.278em" stretchy="false">)</mo></mrow></mrow><mo rspace="0.278em">:=</mo><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>⁢</mo><msup><mi>e</mi><mrow><msub><mi>c</mi><mn>2</mn></msub><mo>⁢</mo><msub><mi>x</mi><mi>i</mi></msub></mrow></msup></mrow></mrow></mrow></math>:</p>
-<table id="EGx541" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx543" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E41"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -326,7 +326,7 @@ q}}\frac{\partial r_{i}}{\partial c_{p}}+r_{i}\frac{\partial^{2}r_{i}}{%
 </div>
 </div>
 <div id="p5" class="ltx_para">
-<p class="ltx_p">Observamos que a solução obtida no exemplo anterior (Exemplo <a href="#ex:mqnl_newton" title="Exemplo 6.2.1. ‣ 6.2 Problemas não lineares ‣ Capítulo 6 Aproximação por mínimos quadrados ‣ Matemática numérica I" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.2.1</span></a>) difere da previamente encontrada no Exemplo <span class="ltx_ref ltx_missing_label ltx_ref_self">LABEL:ex:mq_nlin0</span>. Naquele exemplo, os parâmetros obtidos nos fornecem <math id="p5.m1" class="ltx_Math" alttext="E=6.8\mathrm{e}\!-2\!" display="inline"><mrow><mi>E</mi><mo>=</mo><mrow><mrow><mn>6.8</mn><mo>⁢</mo><mi mathvariant="normal">e</mi></mrow><mo lspace="0.052em">−</mo><mn>2</mn></mrow></mrow></math>, enquanto que a solução do exemplo anterior fornece <math id="p5.m2" class="ltx_Math" alttext="E=6.1\mathrm{e}\!-3\!" display="inline"><mrow><mi>E</mi><mo>=</mo><mrow><mrow><mn>6.1</mn><mo>⁢</mo><mi mathvariant="normal">e</mi></mrow><mo lspace="0.052em">−</mo><mn>3</mn></mrow></mrow></math>. Isto é esperado, pois naquele exemplo resolvemos um problema aproximado, enquanto no exemplo anterior resolvemos o problema por si.</p>
+<p class="ltx_p">Observamos que a solução obtida no exemplo anterior (Exemplo <a href="#ex:mqnl_newton" title="Exemplo 6.2.1. ‣ 6.2 Problemas não lineares ‣ Capítulo 6 Aproximação por mínimos quadrados ‣ Matemática numérica I" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.2.1</span></a>) difere da previamente encontrada no Exemplo <span class="ltx_ref ltx_missing_label ltx_ref_self">LABEL:ex:mq_nlin0</span>. Naquele exemplo, os parâmetros obtidos nos fornecem <math id="p5.m1" class="ltx_Math" alttext="E=6.8\times 10^{-2}" display="inline"><mrow><mi>E</mi><mo>=</mo><mrow><mn>6.8</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>2</mn></mrow></msup></mrow></mrow></math>, enquanto que a solução do exemplo anterior fornece <math id="p5.m2" class="ltx_Math" alttext="E=6.1\times 10^{-3}" display="inline"><mrow><mi>E</mi><mo>=</mo><mrow><mn>6.1</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></mrow></mrow></math>. Isto é esperado, pois naquele exemplo resolvemos um problema aproximado, enquanto no exemplo anterior resolvemos o problema por si.</p>
 </div>
 <div id="p6" class="ltx_para">
 <p class="ltx_p">O emprego do método de Newton para o problema de mínimos quadrados tem a vantagem da taxa de convergência quadrática, entretanto requer a computação das derivadas parciais de segunda ordem do resíduo. Na sequência discutimos alternativas comumente empregadas.</p>
@@ -340,7 +340,7 @@ q}}\frac{\partial r_{i}}{\partial c_{p}}+r_{i}\frac{\partial^{2}r_{i}}{%
 </div>
 <div id="SS1.p2" class="ltx_para">
 <p class="ltx_p">O método de Gauss-Newton é uma técnica iterativa que aproxima o problema não linear de mínimos quadrados (<a href="#eq:prob_nlin_mq" title="In 6.2 Problemas não lineares ‣ Capítulo 6 Aproximação por mínimos quadrados ‣ Matemática numérica I" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.32</span></a>) por uma sequência de problemas lineares. Para seu desenvolvimento, começamos de uma aproximação inicial <math id="SS1.p2.m1" class="ltx_Math" alttext="c^{(1)}=(c_{1}^{(1)},c_{2}^{(1)},\dotsc,c_{m}^{(1)})" display="inline"><mrow><msup><mi>c</mi><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msup><mo>=</mo><mrow><mo stretchy="false">(</mo><msubsup><mi>c</mi><mn>1</mn><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msubsup><mo>,</mo><msubsup><mi>c</mi><mn>2</mn><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msubsup><mo>,</mo><mi mathvariant="normal">…</mi><mo>,</mo><msubsup><mi>c</mi><mi>m</mi><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msubsup><mo stretchy="false">)</mo></mrow></mrow></math> dos parâmetros que queremos ajustar. Também, assumindo que a <math id="SS1.p2.m2" class="ltx_Math" alttext="n" display="inline"><mi>n</mi></math>-ésima iterada <math id="SS1.p2.m3" class="ltx_Math" alttext="c^{(k)}" display="inline"><msup><mi>c</mi><mrow><mo stretchy="false">(</mo><mi>k</mi><mo stretchy="false">)</mo></mrow></msup></math> é conhecida, faremos uso da aproximação de primeira ordem de <math id="SS1.p2.m4" class="ltx_Math" alttext="f(x,c)" display="inline"><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>c</mi><mo stretchy="false">)</mo></mrow></mrow></math> por polinômio de Taylor, i.e.</p>
-<table id="EGx542" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx544" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E46"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -351,7 +351,7 @@ q}}\frac{\partial r_{i}}{\partial c_{p}}+r_{i}\frac{\partial^{2}r_{i}}{%
 </tr></tbody>
 </table>
 <p class="ltx_p">onde</p>
-<table id="EGx543" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx545" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E47"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -365,7 +365,7 @@ q}}\frac{\partial r_{i}}{\partial c_{p}}+r_{i}\frac{\partial^{2}r_{i}}{%
 </div>
 <div id="SS1.p3" class="ltx_para">
 <p class="ltx_p">O método consiste em obter a solução do problema não linear (<a href="#eq:prob_nlin_mq" title="In 6.2 Problemas não lineares ‣ Capítulo 6 Aproximação por mínimos quadrados ‣ Matemática numérica I" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.32</span></a>) pelo limite dos seguintes problemas lineares de mínimos quadrados</p>
-<table id="EGx544" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx546" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="eq:mq_gn0"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -386,7 +386,7 @@ f(x_{i};c^{(k)})\delta^{(k)})^{2}\right]" display="inline"><mrow><mo>[</mo><mrow
 </div>
 <div id="SS1.p4" class="ltx_para">
 <p class="ltx_p">Agora, usando a notação de resíduo <math id="SS1.p4.m1" class="ltx_Math" alttext="r(c)=y-f(x;c)" display="inline"><mrow><mrow><mi>r</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>c</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mi>y</mi><mo>−</mo><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>;</mo><mi>c</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></mrow></math>, observamos que (<a href="#eq:mq_gn0" title="In 6.2.2 Método de Levenberg-Marquardt ‣ 6.2 Problemas não lineares ‣ Capítulo 6 Aproximação por mínimos quadrados ‣ Matemática numérica I" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.55</span></a>) consiste no problema linear de mínimos quadrados</p>
-<table id="EGx545" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx547" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E50"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -397,7 +397,7 @@ f(x_{i};c^{(k)})\delta^{(k)})^{2}\right]" display="inline"><mrow><mo>[</mo><mrow
 </tr></tbody>
 </table>
 <p class="ltx_p">o qual é equivalente a resolver as equações normais</p>
-<table id="EGx546" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx548" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E51"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -409,7 +409,7 @@ f(x_{i};c^{(k)})\delta^{(k)})^{2}\right]" display="inline"><mrow><mo>[</mo><mrow
 </div>
 <div id="SS1.p5" class="ltx_para">
 <p class="ltx_p">Com isso, dada uma aproximação inicial <math id="SS1.p5.m1" class="ltx_Math" alttext="c^{(1)}" display="inline"><msup><mi>c</mi><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></msup></math>, a <span class="ltx_text ltx_font_bold">iteração do método de Gauss-Newton</span> consiste em</p>
-<table id="EGx547" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx549" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch6.E52"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -446,7 +446,7 @@ f(x_{i};c^{(k)})\delta^{(k)})^{2}\right]" display="inline"><mrow><mo>[</mo><mrow
 </div>
 <div id="SS2.p2" class="ltx_para">
 <p class="ltx_p">O método de Levenberg-Marquardt é uma variação do método de Gauss-Newton no qual a direção de busca <math id="SS2.p2.m1" class="ltx_Math" alttext="\delta^{(n)}" display="inline"><msup><mi>δ</mi><mrow><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow></msup></math> é obtida da solução do seguinte problema regularizado</p>
-<table id="EGx548" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx550" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="eq:mq_gn0"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -457,7 +457,7 @@ f(x_{i};c^{(k)})\delta^{(k)})^{2}\right]" display="inline"><mrow><mo>[</mo><mrow
 </tr></tbody>
 </table>
 <p class="ltx_p">ou, equivalentemente,</p>
-<table id="EGx549" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="EGx551" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="eq:mq_gn0"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -552,12 +552,12 @@ f(x_{i};c^{(k)})\delta^{(k)})^{2}\right]" display="inline"><mrow><mo>[</mo><mrow
 </ol>
 </div>
 </div>
-<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx108">Resposta</button></div><div class="collapse" id="Thmrespx108" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
+<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx109">Resposta</button></div><div class="collapse" id="Thmrespx109" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
 <h6 class="ltx_title ltx_runin ltx_font_bold ltx_title_theorem">
 <br class="ltx_break">
 </h6>
-<div id="Thmrespx108.p1" class="ltx_para">
-<p class="ltx_p">a) <math id="Thmrespx108.p1.m1" class="ltx_Math" alttext="c_{1}=2.69971\mathrm{e}\!+0\!" display="inline"><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>=</mo><mrow><mrow><mn>2.69971</mn><mo>⁢</mo><mi mathvariant="normal">e</mi></mrow><mo lspace="0.052em">+</mo><mn>0</mn></mrow></mrow></math>, <math id="Thmrespx108.p1.m2" class="ltx_Math" alttext="c_{2}=-1.44723\mathrm{e}\!+0\!" display="inline"><mrow><msub><mi>c</mi><mn>2</mn></msub><mo>=</mo><mrow><mrow><mo>−</mo><mrow><mn>1.44723</mn><mo>⁢</mo><mi mathvariant="normal">e</mi></mrow></mrow><mo lspace="0.052em">+</mo><mn>0</mn></mrow></mrow></math>, <math id="Thmrespx108.p1.m3" class="ltx_Math" alttext="c_{3}=1.24333\mathrm{e}\!+0\!" display="inline"><mrow><msub><mi>c</mi><mn>3</mn></msub><mo>=</mo><mrow><mrow><mn>1.24333</mn><mo>⁢</mo><mi mathvariant="normal">e</mi></mrow><mo lspace="0.052em">+</mo><mn>0</mn></mrow></mrow></math>; b) divergente.</p>
+<div id="Thmrespx109.p1" class="ltx_para">
+<p class="ltx_p">a) <math id="Thmrespx109.p1.m1" class="ltx_Math" alttext="c_{1}=2.69971\times 10^{+0}" display="inline"><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>=</mo><mrow><mn>2.69971</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>+</mo><mn>0</mn></mrow></msup></mrow></mrow></math>, <math id="Thmrespx109.p1.m2" class="ltx_Math" alttext="c_{2}=-1.44723\times 10^{+0}" display="inline"><mrow><msub><mi>c</mi><mn>2</mn></msub><mo>=</mo><mrow><mo>−</mo><mrow><mn>1.44723</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>+</mo><mn>0</mn></mrow></msup></mrow></mrow></mrow></math>, <math id="Thmrespx109.p1.m3" class="ltx_Math" alttext="c_{3}=1.24333\times 10^{+0}" display="inline"><mrow><msub><mi>c</mi><mn>3</mn></msub><mo>=</mo><mrow><mn>1.24333</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>+</mo><mn>0</mn></mrow></msup></mrow></mrow></math>; b) divergente.</p>
 </div>
 </div>
 <div id="Thmexer2" class="ltx_theorem ltx_theorem_exer">
@@ -568,12 +568,12 @@ f(x_{i};c^{(k)})\delta^{(k)})^{2}\right]" display="inline"><mrow><mo>[</mo><mrow
 <p class="ltx_p">Resolva o exercício anterior (E.<a href="#exer:mqnl_GN" title="E. 6.2.1. ‣ 6.2.3 Exercícios ‣ 6.2 Problemas não lineares ‣ Capítulo 6 Aproximação por mínimos quadrados ‣ Matemática numérica I" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6.2.1</span></a>) usando o método de Levenberg-Marquardt com amortecimento constante <math id="Thmexer2.p1.m1" class="ltx_Math" alttext="\mu=0.2" display="inline"><mrow><mi>μ</mi><mo>=</mo><mn>0.2</mn></mrow></math>.</p>
 </div>
 </div>
-<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx109">Resposta</button></div><div class="collapse" id="Thmrespx109" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
+<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx110">Resposta</button></div><div class="collapse" id="Thmrespx110" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
 <h6 class="ltx_title ltx_runin ltx_font_bold ltx_title_theorem">
 <br class="ltx_break">
 </h6>
-<div id="Thmrespx109.p1" class="ltx_para">
-<p class="ltx_p">a) <math id="Thmrespx109.p1.m1" class="ltx_Math" alttext="c_{1}=2.69971\mathrm{e}\!+0\!" display="inline"><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>=</mo><mrow><mrow><mn>2.69971</mn><mo>⁢</mo><mi mathvariant="normal">e</mi></mrow><mo lspace="0.052em">+</mo><mn>0</mn></mrow></mrow></math>, <math id="Thmrespx109.p1.m2" class="ltx_Math" alttext="c_{2}=-1.44723\mathrm{e}\!+0\!" display="inline"><mrow><msub><mi>c</mi><mn>2</mn></msub><mo>=</mo><mrow><mrow><mo>−</mo><mrow><mn>1.44723</mn><mo>⁢</mo><mi mathvariant="normal">e</mi></mrow></mrow><mo lspace="0.052em">+</mo><mn>0</mn></mrow></mrow></math>, <math id="Thmrespx109.p1.m3" class="ltx_Math" alttext="c_{3}=1.24333\mathrm{e}\!+0\!" display="inline"><mrow><msub><mi>c</mi><mn>3</mn></msub><mo>=</mo><mrow><mrow><mn>1.24333</mn><mo>⁢</mo><mi mathvariant="normal">e</mi></mrow><mo lspace="0.052em">+</mo><mn>0</mn></mrow></mrow></math>; b) <math id="Thmrespx109.p1.m4" class="ltx_Math" alttext="c_{1}=2.69971\mathrm{e}\!+0\!" display="inline"><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>=</mo><mrow><mrow><mn>2.69971</mn><mo>⁢</mo><mi mathvariant="normal">e</mi></mrow><mo lspace="0.052em">+</mo><mn>0</mn></mrow></mrow></math>, <math id="Thmrespx109.p1.m5" class="ltx_Math" alttext="c_{2}=-1.44723\mathrm{e}\!+0\!" display="inline"><mrow><msub><mi>c</mi><mn>2</mn></msub><mo>=</mo><mrow><mrow><mo>−</mo><mrow><mn>1.44723</mn><mo>⁢</mo><mi mathvariant="normal">e</mi></mrow></mrow><mo lspace="0.052em">+</mo><mn>0</mn></mrow></mrow></math>, <math id="Thmrespx109.p1.m6" class="ltx_Math" alttext="c_{3}=1.24333\mathrm{e}\!+0\!" display="inline"><mrow><msub><mi>c</mi><mn>3</mn></msub><mo>=</mo><mrow><mrow><mn>1.24333</mn><mo>⁢</mo><mi mathvariant="normal">e</mi></mrow><mo lspace="0.052em">+</mo><mn>0</mn></mrow></mrow></math></p>
+<div id="Thmrespx110.p1" class="ltx_para">
+<p class="ltx_p">a) <math id="Thmrespx110.p1.m1" class="ltx_Math" alttext="c_{1}=2.69971\times 10^{+0}" display="inline"><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>=</mo><mrow><mn>2.69971</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>+</mo><mn>0</mn></mrow></msup></mrow></mrow></math>, <math id="Thmrespx110.p1.m2" class="ltx_Math" alttext="c_{2}=-1.44723\times 10^{+0}" display="inline"><mrow><msub><mi>c</mi><mn>2</mn></msub><mo>=</mo><mrow><mo>−</mo><mrow><mn>1.44723</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>+</mo><mn>0</mn></mrow></msup></mrow></mrow></mrow></math>, <math id="Thmrespx110.p1.m3" class="ltx_Math" alttext="c_{3}=1.24333\times 10^{+0}" display="inline"><mrow><msub><mi>c</mi><mn>3</mn></msub><mo>=</mo><mrow><mn>1.24333</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>+</mo><mn>0</mn></mrow></msup></mrow></mrow></math>; b) <math id="Thmrespx110.p1.m4" class="ltx_Math" alttext="c_{1}=2.69971\times 10^{+0}" display="inline"><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>=</mo><mrow><mn>2.69971</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>+</mo><mn>0</mn></mrow></msup></mrow></mrow></math>, <math id="Thmrespx110.p1.m5" class="ltx_Math" alttext="c_{2}=-1.44723\times 10^{+0}" display="inline"><mrow><msub><mi>c</mi><mn>2</mn></msub><mo>=</mo><mrow><mo>−</mo><mrow><mn>1.44723</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>+</mo><mn>0</mn></mrow></msup></mrow></mrow></mrow></math>, <math id="Thmrespx110.p1.m6" class="ltx_Math" alttext="c_{3}=1.24333\times 10^{+0}" display="inline"><mrow><msub><mi>c</mi><mn>3</mn></msub><mo>=</mo><mrow><mn>1.24333</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mrow><mo>+</mo><mn>0</mn></mrow></msup></mrow></mrow></math></p>
 </div>
 </div>
 </section>
@@ -616,7 +616,7 @@ f(x_{i};c^{(k)})\delta^{(k)})^{2}\right]" display="inline"><mrow><mo>[</mo><mrow
 <div class="ltx_align_center">
 <a href="cap_ajuste_sec_prob_lin.html" title="In Capítulo 6 Aproximação por mínimos quadrados ‣ Matemática numérica I" class="ltx_ref" rel="prev"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">6.1 </span>Problemas lineares</span></a><a href="bib.html" title="In Matemática numérica I" class="ltx_ref" rel="bibliography"><span class="ltx_text ltx_ref_title">Referências</span></a><a href="bib.html" title="In Matemática numérica I" class="ltx_ref" rel="next"><span class="ltx_text ltx_ref_title">Referências</span></a>
 </div>
-<div class="ltx_page_logo">Generated  on Fri Nov  6 08:33:34 2026 by <a href="http://dlmf.nist.gov/LaTeXML/" class="ltx_LaTeXML_logo"><span style="letter-spacing:-0.2em; margin-right:0.1em;">L<span class="ltx_font_smallcaps" style="position:relative; bottom:2.2pt;">a</span>T<span class="ltx_font_smallcaps" style="font-size:120%;position:relative; bottom:-0.2ex;">e</span></span><span style="font-size:90%; position:relative; bottom:-0.2ex;">XML</span><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==" alt="Mascot Sammy"></a>
+<div class="ltx_page_logo">Generated  on Wed Dec  2 10:52:31 2026 by <a href="http://dlmf.nist.gov/LaTeXML/" class="ltx_LaTeXML_logo"><span style="letter-spacing:-0.2em; margin-right:0.1em;">L<span class="ltx_font_smallcaps" style="position:relative; bottom:2.2pt;">a</span>T<span class="ltx_font_smallcaps" style="font-size:120%;position:relative; bottom:-0.2ex;">e</span></span><span style="font-size:90%; position:relative; bottom:-0.2ex;">XML</span><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==" alt="Mascot Sammy"></a>
 </div></footer><p><a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br />Este texto é disponibilizado nos termos da Licença <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/deed.pt_BR">Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional</a>. Ícones e elementos gráficos podem estar sujeitos a condições adicionais.</p>
 </div>
 <div class="card mb-1 bg-light" id="rodape">

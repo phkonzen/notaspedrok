@@ -2,8 +2,8 @@
 <head>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 <title>NPK - 5.2 Interpolação de Lagrange ‣ Capítulo 5 Interpolação ‣ Matemática numérica I</title>
-<!--Generated on Fri Nov  6 08:33:34 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
-<!--Document created on 6 de novembro de 2026.-->
+<!--Generated on Wed Dec  2 10:52:31 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
+<!--Document created on 2 de dezembro de 2026.-->
 
 <link rel="stylesheet" href="LaTeXML.css" type="text/css">
 <link rel="stylesheet" href="ltx-book.css" type="text/css">
@@ -133,7 +133,7 @@
 
 <div id="p1" class="ltx_para">
 <p class="ltx_p"><span class="ltx_text" style="background-color:#FFFF00;">Interpolação de Lagrange<span id="Ch5.footnote3" class="ltx_note ltx_role_footnote"><sup class="ltx_note_mark">3</sup><span class="ltx_note_outer"><span class="ltx_note_content"><sup class="ltx_note_mark">3</sup><span class="ltx_tag ltx_tag_note">3</span>Joseph-Louis Lagrange, 1736 - 1813, matemático italiano. Fonte: <a href="https://pt.wikipedia.org/wiki/Joseph-Louis_Lagrange" title="" class="ltx_ref ltx_href">Wikipédia: Joseph-Louis Lagrange</a>.</span></span></span> é uma técnica para a computação do polinômio interpolador <math id="p1.m1" class="ltx_Math" alttext="p(x)" display="inline"><mrow><mi mathbackground="#FFFF00">p</mi><mo>⁢</mo><mrow><mo mathbackground="#FFFF00" stretchy="false">(</mo><mi mathbackground="#FFFF00">x</mi><mo mathbackground="#FFFF00" stretchy="false">)</mo></mrow></mrow></math> de um conjunto de pontos <math id="p1.m2" class="ltx_Math" alttext="\{(x_{i},y_{i})\}_{i=1}^{n}" display="inline"><msubsup><mrow><mo mathbackground="#FFFF00" stretchy="false">{</mo><mrow><mo mathbackground="#FFFF00" stretchy="false">(</mo><msub><mi mathbackground="#FFFF00">x</mi><mi mathbackground="#FFFF00">i</mi></msub><mo mathbackground="#FFFF00">,</mo><msub><mi mathbackground="#FFFF00">y</mi><mi mathbackground="#FFFF00">i</mi></msub><mo mathbackground="#FFFF00" stretchy="false">)</mo></mrow><mo mathbackground="#FFFF00" stretchy="false">}</mo></mrow><mrow><mi mathbackground="#FFFF00">i</mi><mo mathbackground="#FFFF00">=</mo><mn mathbackground="#FFFF00">1</mn></mrow><mi mathbackground="#FFFF00">n</mi></msubsup></math> dados</span>. A ideia consiste em escrever o polinômio interpolador na forma</p>
-<table id="Ch6.S2.EGx474" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="Ch6.S2.EGx476" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch5.E14"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -150,7 +150,7 @@
 </tr></tbody>
 </table>
 <p class="ltx_p">onde <math id="p1.m3" class="ltx_Math" alttext="L_{i}(x)" display="inline"><mrow><msub><mi>L</mi><mi>i</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow></math> é chamado de <math id="p1.m4" class="ltx_Math" alttext="i" display="inline"><mi>i</mi></math>-ésimo polinômio de Lagrange e é definido como o polinômio de grau <math id="p1.m5" class="ltx_Math" alttext="n-1" display="inline"><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></math> que satisfaz</p>
-<table id="Ch6.S2.EGx475" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="Ch6.S2.EGx477" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch5.E16"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -161,7 +161,7 @@
 </tr></tbody>
 </table>
 <p class="ltx_p">Mais especificamente, temos que <span class="ltx_text" style="background-color:#FFFF00;"><math id="p1.m6" class="ltx_Math" alttext="L_{i}(x)" display="inline"><mrow><msub><mi mathbackground="#FFFF00">L</mi><mi mathbackground="#FFFF00">i</mi></msub><mo>⁢</mo><mrow><mo mathbackground="#FFFF00" stretchy="false">(</mo><mi mathbackground="#FFFF00">x</mi><mo mathbackground="#FFFF00" stretchy="false">)</mo></mrow></mrow></math> tem raízes <math id="p1.m7" class="ltx_Math" alttext="\{x_{1},\ldots,x_{i-1},x_{i+1},\ldots,x_{n}\}" display="inline"><mrow><mo mathbackground="#FFFF00" stretchy="false">{</mo><msub><mi mathbackground="#FFFF00">x</mi><mn mathbackground="#FFFF00">1</mn></msub><mo mathbackground="#FFFF00">,</mo><mi mathbackground="#FFFF00" mathvariant="normal">…</mi><mo mathbackground="#FFFF00">,</mo><msub><mi mathbackground="#FFFF00">x</mi><mrow><mi mathbackground="#FFFF00">i</mi><mo mathbackground="#FFFF00">−</mo><mn mathbackground="#FFFF00">1</mn></mrow></msub><mo mathbackground="#FFFF00">,</mo><msub><mi mathbackground="#FFFF00">x</mi><mrow><mi mathbackground="#FFFF00">i</mi><mo mathbackground="#FFFF00">+</mo><mn mathbackground="#FFFF00">1</mn></mrow></msub><mo mathbackground="#FFFF00">,</mo><mi mathbackground="#FFFF00" mathvariant="normal">…</mi><mo mathbackground="#FFFF00">,</mo><msub><mi mathbackground="#FFFF00">x</mi><mi mathbackground="#FFFF00">n</mi></msub><mo mathbackground="#FFFF00" stretchy="false">}</mo></mrow></math></span> e, portanto, pode ser decomposto na forma</p>
-<table id="Ch6.S2.EGx476" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="Ch6.S2.EGx478" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch5.E17"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -182,7 +182,7 @@
 </tr></tbody>
 </table>
 <p class="ltx_p">Além disso, como <math id="p1.m8" class="ltx_Math" alttext="L_{i}(x_{i})=1" display="inline"><mrow><mrow><msub><mi>L</mi><mi>i</mi></msub><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mn>1</mn></mrow></math>, temos</p>
-<table id="Ch6.S2.EGx477" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="Ch6.S2.EGx479" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch5.E19"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -193,7 +193,7 @@ _{i}-x_{j})}." display="inline"><mrow><mrow><msub><mi>c</mi><mi>i</mi></msub><mo
 </tr></tbody>
 </table>
 <p class="ltx_p">Assim sendo, podemos concluir que</p>
-<table id="Ch6.S2.EGx478" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="Ch6.S2.EGx480" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch5.E20"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -223,7 +223,7 @@ x_{i}-x_{j}}}" display="inline"><menclose notation="box"><mrow><mrow><msub><mi>L
 </h6>
 <div id="Thmex1.p1" class="ltx_para">
 <p class="ltx_p">Consideramos o problema de encontrar o polinômio interpolador do conjunto de pontos <math id="Thmex1.p1.m1" class="ltx_Math" alttext="\{(-1,-1),(0,1),(1,1/2)\}" display="inline"><mrow><mo stretchy="false">{</mo><mrow><mo stretchy="false">(</mo><mrow><mo>−</mo><mn>1</mn></mrow><mo>,</mo><mrow><mo>−</mo><mn>1</mn></mrow><mo stretchy="false">)</mo></mrow><mo>,</mo><mrow><mo stretchy="false">(</mo><mn>0,1</mn><mo stretchy="false">)</mo></mrow><mo>,</mo><mrow><mo stretchy="false">(</mo><mrow><mn>1,1</mn><mo>/</mo><mn>2</mn></mrow><mo stretchy="false">)</mo></mrow><mo stretchy="false">}</mo></mrow></math>. Como temos 3 pontos, o polinômio tem grau 2 e pode ser escrito na seguinte forma de Lagrange</p>
-<table id="Ch6.S2.EGx479" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="Ch6.S2.EGx481" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch5.E22"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -233,7 +233,7 @@ x_{i}-x_{j}}}" display="inline"><menclose notation="box"><mrow><mrow><msub><mi>L
 </tr></tbody>
 </table>
 <p class="ltx_p">onde <math id="Thmex1.p1.m2" class="ltx_Math" alttext="y_{1}=-1" display="inline"><mrow><msub><mi>y</mi><mn>1</mn></msub><mo>=</mo><mrow><mo>−</mo><mn>1</mn></mrow></mrow></math>, <math id="Thmex1.p1.m3" class="ltx_Math" alttext="y_{2}=1" display="inline"><mrow><msub><mi>y</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn></mrow></math> e <math id="Thmex1.p1.m4" class="ltx_Math" alttext="y_{3}=1/2" display="inline"><mrow><msub><mi>y</mi><mn>3</mn></msub><mo>=</mo><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow></mrow></math>. Os polinômios de Lagrange são dados por</p>
-<table id="Ch6.S2.EGx480" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="Ch6.S2.EGx482" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch5.E23"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -273,7 +273,7 @@ x_{i}-x_{j}}}" display="inline"><menclose notation="box"><mrow><mrow><msub><mi>L
 </tr></tbody>
 </table>
 <p class="ltx_p">E, então, temos o polinômio interpolador</p>
-<table id="Ch6.S2.EGx481" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="Ch6.S2.EGx483" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch5.E30"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -283,95 +283,95 @@ x_{i}-x_{j}}}" display="inline"><menclose notation="box"><mrow><mrow><msub><mi>L
 </tr></tbody>
 </table>
 </div>
-<figure id="LST13" class="ltx_float ltx_lstlisting">
-<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_float">Código 13: </span>poliLagrange.py</figcaption>
+<figure id="LST14" class="ltx_float ltx_lstlisting">
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_float">Código 14: </span>poliLagrange.py</figcaption>
 <div class="ltx_listing ltx_lst_language_Python ltx_lst_numbers_left ltx_lstlisting ltx_listing" style="background-color:#F7F7F7;">
 <div class="ltx_listing_data"><a href="data:text/plain;base64,aW1wb3J0IG51bXB5IGFzIG5wCgpkZWYgcG9saUxhZ3JhbmdlKHhwdHMsIHlwdHMpOgogICMgbnVtLiBwdHMKICBuID0geHB0cy5zaXplCiAgIyBpbnRlcnAgcG9saQogIHAgPSBucC5wb2x5MWQoMCkKICBmb3IgaSBpbiByYW5nZShuKToKICAgICMgTGFncmFuZ2UgcG9saQogICAgTCA9IG5wLnBvbHkxZCgxKQogICAgZm9yIGogaW4gcmFuZ2Uobik6CiAgICAgIGlmIChpICE9IGopOgogICAgICAgIEwgKj0gbnAucG9seTFkKFsxLCAteHB0c1tqXV0pLyh4cHRzW2ldLXhwdHNbal0pCiAgICBwICs9IHlwdHNbaV0gKiBMCiAgcmV0dXJuIHAKCgoKIyBleGVtcGxvCnhwdHMgPSBucC5hcnJheShbLTEuLCAwLCAxXSkKeXB0cyA9IG5wLmFycmF5KFstMS4sIDEsIDEvMl0pCgoKIyBpbnRlcnAgcG9saQpwID0gcG9saUxhZ3JhbmdlKHhwdHMsIHlwdHMpCnByaW50KHApCgojIHZlcmlmaWNhw6fDo28KcHJpbnQocCh4KSk=" download="">⬇</a></div>
-<div id="lstnumberx946" class="ltx_listingline">
+<div id="lstnumberx943" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">1</span><span class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:90%;color:#0000FF;">import</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">numpy</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">as</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">np</span>
 </div>
-<div id="lstnumberx947" class="ltx_listingline">
+<div id="lstnumberx944" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">2</span>
 </div>
-<div id="lstnumberx948" class="ltx_listingline">
+<div id="lstnumberx945" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">3</span><span class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:90%;color:#0000FF;">def</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">poliLagrange</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">xpts</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">,</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">ypts</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">):</span>
 </div>
-<div id="lstnumberx949" class="ltx_listingline">
+<div id="lstnumberx946" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">4</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">  </span><span class="ltx_text ltx_lst_comment ltx_font_typewriter" style="font-size:90%;"><span class="ltx_text ltx_font_italic" style="color:#808080;">#<span class="ltx_text ltx_lst_space"> </span>num.<span class="ltx_text ltx_lst_space"> </span>pts</span></span>
 </div>
-<div id="lstnumberx950" class="ltx_listingline">
+<div id="lstnumberx947" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">5</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">  </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">n</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">xpts</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">.</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">size</span>
 </div>
-<div id="lstnumberx951" class="ltx_listingline">
+<div id="lstnumberx948" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">6</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">  </span><span class="ltx_text ltx_lst_comment ltx_font_typewriter" style="font-size:90%;"><span class="ltx_text ltx_font_italic" style="color:#808080;">#<span class="ltx_text ltx_lst_space"> </span>interp<span class="ltx_text ltx_lst_space"> </span>poli</span></span>
 </div>
-<div id="lstnumberx952" class="ltx_listingline">
+<div id="lstnumberx949" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">7</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">  </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">p</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">np</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">.</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">poly1d</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(0)</span>
 </div>
-<div id="lstnumberx953" class="ltx_listingline">
+<div id="lstnumberx950" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">8</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">  </span><span class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:90%;color:#0000FF;">for</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">i</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:90%;color:#0000FF;">in</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_keyword ltx_lst_keywords2 ltx_font_typewriter" style="font-size:90%;color:#0000FF;">range</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">n</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">):</span>
 </div>
-<div id="lstnumberx954" class="ltx_listingline">
+<div id="lstnumberx951" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">9</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">    </span><span class="ltx_text ltx_lst_comment ltx_font_typewriter" style="font-size:90%;"><span class="ltx_text ltx_font_italic" style="color:#808080;">#<span class="ltx_text ltx_lst_space"> </span>Lagrange<span class="ltx_text ltx_lst_space"> </span>poli</span></span>
 </div>
-<div id="lstnumberx955" class="ltx_listingline">
+<div id="lstnumberx952" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">10</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">    </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">L</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">np</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">.</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">poly1d</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(1)</span>
 </div>
-<div id="lstnumberx956" class="ltx_listingline">
+<div id="lstnumberx953" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">11</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">    </span><span class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:90%;color:#0000FF;">for</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">j</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:90%;color:#0000FF;">in</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_keyword ltx_lst_keywords2 ltx_font_typewriter" style="font-size:90%;color:#0000FF;">range</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">n</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">):</span>
 </div>
-<div id="lstnumberx957" class="ltx_listingline">
+<div id="lstnumberx954" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">12</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">      </span><span class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:90%;color:#0000FF;">if</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">i</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">!=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">j</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">):</span>
 </div>
-<div id="lstnumberx958" class="ltx_listingline">
+<div id="lstnumberx955" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">13</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">        </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">L</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">*=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">np</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">.</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">poly1d</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">([1,</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">-</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">xpts</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">[</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">j</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">]])/(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">xpts</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">[</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">i</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">]-</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">xpts</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">[</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">j</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">])</span>
 </div>
-<div id="lstnumberx959" class="ltx_listingline">
+<div id="lstnumberx956" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">14</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">    </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">p</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">+=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">ypts</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">[</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">i</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">]</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">*</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">L</span>
 </div>
-<div id="lstnumberx960" class="ltx_listingline">
+<div id="lstnumberx957" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">15</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;">  </span><span class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:90%;color:#0000FF;">return</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">p</span>
 </div>
-<div id="lstnumberx961" class="ltx_listingline">
+<div id="lstnumberx958" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">16</span>
 </div>
-<div id="lstnumberx962" class="ltx_listingline">
+<div id="lstnumberx959" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">17</span>
 </div>
-<div id="lstnumberx963" class="ltx_listingline">
+<div id="lstnumberx960" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">18</span>
 </div>
-<div id="lstnumberx964" class="ltx_listingline">
+<div id="lstnumberx961" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">19</span><span class="ltx_text ltx_lst_comment ltx_font_typewriter" style="font-size:90%;"><span class="ltx_text ltx_font_italic" style="color:#808080;">#<span class="ltx_text ltx_lst_space"> </span>exemplo</span></span>
 </div>
-<div id="lstnumberx965" class="ltx_listingline">
+<div id="lstnumberx962" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">20</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">xpts</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">np</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">.</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">array</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">([-1.,</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">0,</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">1])</span>
 </div>
-<div id="lstnumberx966" class="ltx_listingline">
+<div id="lstnumberx963" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">21</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">ypts</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">np</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">.</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">array</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">([-1.,</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">1,</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">1/2])</span>
 </div>
-<div id="lstnumberx967" class="ltx_listingline">
+<div id="lstnumberx964" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">22</span>
 </div>
-<div id="lstnumberx968" class="ltx_listingline">
+<div id="lstnumberx965" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">23</span>
 </div>
-<div id="lstnumberx969" class="ltx_listingline">
+<div id="lstnumberx966" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">24</span><span class="ltx_text ltx_lst_comment ltx_font_typewriter" style="font-size:90%;"><span class="ltx_text ltx_font_italic" style="color:#808080;">#<span class="ltx_text ltx_lst_space"> </span>interp<span class="ltx_text ltx_lst_space"> </span>poli</span></span>
 </div>
-<div id="lstnumberx970" class="ltx_listingline">
+<div id="lstnumberx967" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">25</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">p</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">poliLagrange</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">xpts</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">,</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">ypts</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">)</span>
 </div>
-<div id="lstnumberx971" class="ltx_listingline">
+<div id="lstnumberx968" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">26</span><span class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:90%;color:#0000FF;">print</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">p</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">)</span>
 </div>
-<div id="lstnumberx972" class="ltx_listingline">
+<div id="lstnumberx969" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">27</span>
 </div>
-<div id="lstnumberx973" class="ltx_listingline">
+<div id="lstnumberx970" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">28</span><span class="ltx_text ltx_lst_comment ltx_font_typewriter" style="font-size:90%;"><span class="ltx_text ltx_font_italic" style="color:#808080;">#<span class="ltx_text ltx_lst_space"> </span>verifica<span class="ltx_text ltx_lst_literate">ç</span><span class="ltx_text ltx_lst_literate">ã</span>o</span></span>
 </div>
-<div id="lstnumberx974" class="ltx_listingline">
+<div id="lstnumberx971" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">29</span><span class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:90%;color:#0000FF;">print</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">p</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">x</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">))</span>
 </div>
 </div>
@@ -390,7 +390,7 @@ x_{i}-x_{j}}}" display="inline"><menclose notation="box"><mrow><mrow><msub><mi>L
 </h6>
 <div id="Thmteo1.p1" class="ltx_para">
 <p class="ltx_p">Sejam dados uma função <math id="Thmteo1.p1.m1" class="ltx_Math" alttext="f\in C^{n+1}([a,b])" display="inline"><mrow><mi>f</mi><mo>∈</mo><mrow><msup><mi>C</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mrow><mo stretchy="false">[</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="false">]</mo></mrow><mo stretchy="false">)</mo></mrow></mrow></mrow></math> e <math id="Thmteo1.p1.m2" class="ltx_Math" alttext="n" display="inline"><mi>n</mi></math> pontos <math id="Thmteo1.p1.m3" class="ltx_Math" alttext="\{x_{i}\}_{i=1}^{n}\subset[a,b]" display="inline"><mrow><msubsup><mrow><mo stretchy="false">{</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">}</mo></mrow><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></msubsup><mo>⊂</mo><mrow><mo stretchy="false">[</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="false">]</mo></mrow></mrow></math>. Então, o polinômio interpolador do conjunto de pontos <math id="Thmteo1.p1.m4" class="ltx_Math" alttext="\{x_{i},y_{i}=f(x_{i})\}_{i=1}^{n}" display="inline"><msubsup><mrow><mo stretchy="false">{</mo><mrow><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>y</mi><mi>i</mi></msub></mrow><mo>=</mo><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow></mrow></mrow><mo stretchy="false">}</mo></mrow><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></msubsup></math> satisfaz</p>
-<table id="Ch6.S2.EGx482" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="Ch6.S2.EGx484" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch5.E31"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -408,7 +408,7 @@ _{i})}." display="inline"><mrow><menclose notation="box"><mrow><mrow><mi>f</mi><
 </h6>
 <div id="Thmex2.p1" class="ltx_para">
 <p class="ltx_p">Consideramos o problema de aproximar <math id="Thmex2.p1.m1" class="ltx_Math" alttext="f(x)=\operatorname{sen}(x)" display="inline"><mrow><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mi>sen</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></math> pelo polinômio interpolador do conjunto de pontos <math id="Thmex2.p1.m2" class="ltx_Math" alttext="x_{1}=0" display="inline"><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow></math>, <math id="Thmex2.p1.m3" class="ltx_Math" alttext="x_{2}=\pi/2" display="inline"><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mrow><mi>π</mi><mo>/</mo><mn>2</mn></mrow></mrow></math> e <math id="Thmex2.p1.m4" class="ltx_Math" alttext="x_{3}=\pi" display="inline"><mrow><msub><mi>x</mi><mn>3</mn></msub><mo>=</mo><mi>π</mi></mrow></math>. I.e., queremos determinar o polinômio <math id="Thmex2.p1.m5" class="ltx_Math" alttext="p(x)" display="inline"><mrow><mi>p</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow></math> de grau <math id="Thmex2.p1.m6" class="ltx_Math" alttext="2" display="inline"><mn>2</mn></math> que interpola os pontos <math id="Thmex2.p1.m7" class="ltx_Math" alttext="\{(0,0),\leavevmode\nobreak\ (\pi/2,1),\leavevmode\nobreak\ (\pi,0)\}" display="inline"><mrow><mo stretchy="false">{</mo><mrow><mo stretchy="false">(</mo><mn>0,0</mn><mo stretchy="false">)</mo></mrow><mo rspace="0.667em">,</mo><mrow><mo stretchy="false">(</mo><mrow><mi>π</mi><mo>/</mo><mn>2,1</mn></mrow><mo stretchy="false">)</mo></mrow><mo rspace="0.667em">,</mo><mrow><mo stretchy="false">(</mo><mrow><mi>π</mi><mo>⁢</mo><mn>,0</mn></mrow><mo stretchy="false">)</mo></mrow><mo stretchy="false">}</mo></mrow></math>. Usando a técnica de Lagrange, obtemos</p>
-<table id="Ch6.S2.EGx483" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
+<table id="Ch6.S2.EGx485" class="ltx_equationgroup ltx_eqn_align ltx_eqn_table">
 
 <tbody id="Ch5.E32"><tr class="ltx_equation ltx_eqn_row ltx_align_baseline">
 <td class="ltx_eqn_cell ltx_eqn_center_padleft"></td>
@@ -425,13 +425,13 @@ _{i})}." display="inline"><mrow><menclose notation="box"><mrow><mrow><mi>f</mi><
 <div id="Thmex2.p2" class="ltx_para">
 <div class="ltx_listing ltx_lst_language_Python ltx_lst_numbers_left ltx_lstlisting ltx_listing" style="background-color:#F7F7F7;">
 <div class="ltx_listing_data"><a href="data:text/plain;base64,eCA9IG5wLmFycmF5KFswLCBucC5waS8yLCBucC5waV0pCmYgPSBsYW1iZGEgeDogbnAuc2luKHgpCnBvbGkgPSBwb2xpTGFncmFuZ2UoeCwgZih4KSk=" download="">⬇</a></div>
-<div id="lstnumberx975" class="ltx_listingline">
+<div id="lstnumberx972" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">1</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">x</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">np</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">.</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">array</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">([0,</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">np</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">.</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">pi</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">/2,</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">np</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">.</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">pi</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">])</span>
 </div>
-<div id="lstnumberx976" class="ltx_listingline">
+<div id="lstnumberx973" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">2</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">f</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:90%;color:#0000FF;">lambda</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">x</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">:</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">np</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">.</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">sin</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">x</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">)</span>
 </div>
-<div id="lstnumberx977" class="ltx_listingline">
+<div id="lstnumberx974" class="ltx_listingline">
 <span class="ltx_tag ltx_tag_listingline">3</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">poli</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">=</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">poliLagrange</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">x</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">,</span><span class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;"> </span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">f</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">(</span><span class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;">x</span><span class="ltx_text ltx_font_typewriter" style="font-size:90%;">))</span>
 </div>
 </div>
@@ -450,12 +450,12 @@ _{i})}." display="inline"><mrow><menclose notation="box"><mrow><mrow><mi>f</mi><
 <p class="ltx_p">Use a técnica de Lagrange para obter o polinômio interpolador do conjunto de pontos <math id="Thmexer1.p1.m1" class="ltx_math_unparsed" alttext="\{(-1,-1)" display="inline"><mrow><mo stretchy="false">{</mo><mrow><mo stretchy="false">(</mo><mo lspace="0em">−</mo><mn>1</mn><mo rspace="0em">,</mo><mo lspace="0em">−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></mrow></math>, <math id="Thmexer1.p1.m2" class="ltx_Math" alttext="(-0.5,1)" display="inline"><mrow><mo stretchy="false">(</mo><mrow><mo>−</mo><mn>0.5,1</mn></mrow><mo stretchy="false">)</mo></mrow></math>, <math id="Thmexer1.p1.m3" class="ltx_math_unparsed" alttext="(1,2)\}" display="inline"><mrow><mrow><mo stretchy="false">(</mo><mn>1,2</mn><mo stretchy="false">)</mo></mrow><mo stretchy="false">}</mo></mrow></math>.</p>
 </div>
 </div>
-<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx93">Resposta</button></div><div class="collapse" id="Thmrespx93" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
+<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx94">Resposta</button></div><div class="collapse" id="Thmrespx94" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
 <h6 class="ltx_title ltx_runin ltx_font_bold ltx_title_theorem">
 <br class="ltx_break">
 </h6>
-<div id="Thmrespx93.p1" class="ltx_para">
-<p class="ltx_p"><math id="Thmrespx93.p1.m1" class="ltx_Math" alttext="-1,\bar{6}x^{2}+1.5x+2.1\bar{6}" display="inline"><mrow><mrow><mo>−</mo><mn>1</mn></mrow><mo>,</mo><mrow><mrow><mover accent="true"><mn>6</mn><mo>¯</mo></mover><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>+</mo><mrow><mn>1.5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mrow><mn>2.1</mn><mo>⁢</mo><mover accent="true"><mn>6</mn><mo>¯</mo></mover></mrow></mrow></mrow></math></p>
+<div id="Thmrespx94.p1" class="ltx_para">
+<p class="ltx_p"><math id="Thmrespx94.p1.m1" class="ltx_Math" alttext="-1,\bar{6}x^{2}+1.5x+2.1\bar{6}" display="inline"><mrow><mrow><mo>−</mo><mn>1</mn></mrow><mo>,</mo><mrow><mrow><mover accent="true"><mn>6</mn><mo>¯</mo></mover><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>+</mo><mrow><mn>1.5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mrow><mn>2.1</mn><mo>⁢</mo><mover accent="true"><mn>6</mn><mo>¯</mo></mover></mrow></mrow></mrow></math></p>
 </div>
 </div>
 <div id="Thmexer2" class="ltx_theorem ltx_theorem_exer">
@@ -466,12 +466,12 @@ _{i})}." display="inline"><mrow><menclose notation="box"><mrow><mrow><mi>f</mi><
 <p class="ltx_p">Use a técnica de Lagrange para obter o polinômio interpolador do conjunto de pontos <math id="Thmexer2.p1.m1" class="ltx_math_unparsed" alttext="\{(-1,-1)" display="inline"><mrow><mo stretchy="false">{</mo><mrow><mo stretchy="false">(</mo><mo lspace="0em">−</mo><mn>1</mn><mo rspace="0em">,</mo><mo lspace="0em">−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></mrow></math>, <math id="Thmexer2.p1.m2" class="ltx_Math" alttext="(0,1)" display="inline"><mrow><mo stretchy="false">(</mo><mn>0,1</mn><mo stretchy="false">)</mo></mrow></math>, <math id="Thmexer2.p1.m3" class="ltx_Math" alttext="(1,1/2)" display="inline"><mrow><mo stretchy="false">(</mo><mrow><mn>1,1</mn><mo>/</mo><mn>2</mn></mrow><mo stretchy="false">)</mo></mrow></math>, <math id="Thmexer2.p1.m4" class="ltx_math_unparsed" alttext="(2,1)\}" display="inline"><mrow><mrow><mo stretchy="false">(</mo><mn>2,1</mn><mo stretchy="false">)</mo></mrow><mo stretchy="false">}</mo></mrow></math>.</p>
 </div>
 </div>
-<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx94">Resposta</button></div><div class="collapse" id="Thmrespx94" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
+<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx95">Resposta</button></div><div class="collapse" id="Thmrespx95" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
 <h6 class="ltx_title ltx_runin ltx_font_bold ltx_title_theorem">
 <br class="ltx_break">
 </h6>
-<div id="Thmrespx94.p1" class="ltx_para">
-<p class="ltx_p"><math id="Thmrespx94.p1.m1" class="ltx_Math" alttext="0.58\bar{3}x^{3}-1.25x^{2}+0.1\bar{6}x+1" display="inline"><mrow><mrow><mrow><mn>0.58</mn><mo>⁢</mo><mover accent="true"><mn>3</mn><mo>¯</mo></mover><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><mo>−</mo><mrow><mn>1.25</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mn>0.1</mn><mo>⁢</mo><mover accent="true"><mn>6</mn><mo>¯</mo></mover><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mn>1</mn></mrow></math>.</p>
+<div id="Thmrespx95.p1" class="ltx_para">
+<p class="ltx_p"><math id="Thmrespx95.p1.m1" class="ltx_Math" alttext="0.58\bar{3}x^{3}-1.25x^{2}+0.1\bar{6}x+1" display="inline"><mrow><mrow><mrow><mn>0.58</mn><mo>⁢</mo><mover accent="true"><mn>3</mn><mo>¯</mo></mover><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><mo>−</mo><mrow><mn>1.25</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mn>0.1</mn><mo>⁢</mo><mover accent="true"><mn>6</mn><mo>¯</mo></mover><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mn>1</mn></mrow></math>.</p>
 </div>
 </div>
 <div id="Thmexer3" class="ltx_theorem ltx_theorem_exer">
@@ -482,12 +482,12 @@ _{i})}." display="inline"><mrow><menclose notation="box"><mrow><mrow><mi>f</mi><
 <p class="ltx_p">Use a técnica de Lagrange para obter o polinômio interpolador do conjunto de pontos <math id="Thmexer3.p1.m1" class="ltx_math_unparsed" alttext="\{(-1,-1)" display="inline"><mrow><mo stretchy="false">{</mo><mrow><mo stretchy="false">(</mo><mo lspace="0em">−</mo><mn>1</mn><mo rspace="0em">,</mo><mo lspace="0em">−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></mrow></math>, <math id="Thmexer3.p1.m2" class="ltx_Math" alttext="(0,1)" display="inline"><mrow><mo stretchy="false">(</mo><mn>0,1</mn><mo stretchy="false">)</mo></mrow></math>, <math id="Thmexer3.p1.m3" class="ltx_Math" alttext="(1,1/2)" display="inline"><mrow><mo stretchy="false">(</mo><mrow><mn>1,1</mn><mo>/</mo><mn>2</mn></mrow><mo stretchy="false">)</mo></mrow></math>, <math id="Thmexer3.p1.m4" class="ltx_Math" alttext="(2,1)" display="inline"><mrow><mo stretchy="false">(</mo><mn>2,1</mn><mo stretchy="false">)</mo></mrow></math>, <math id="Thmexer3.p1.m5" class="ltx_math_unparsed" alttext="(2.5,1)\}" display="inline"><mrow><mrow><mo stretchy="false">(</mo><mn>2.5,1</mn><mo stretchy="false">)</mo></mrow><mo stretchy="false">}</mo></mrow></math>.</p>
 </div>
 </div>
-<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx95">Resposta</button></div><div class="collapse" id="Thmrespx95" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
+<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx96">Resposta</button></div><div class="collapse" id="Thmrespx96" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
 <h6 class="ltx_title ltx_runin ltx_font_bold ltx_title_theorem">
 <br class="ltx_break">
 </h6>
-<div id="Thmrespx95.p1" class="ltx_para">
-<p class="ltx_p"><math id="Thmrespx95.p1.m1" class="ltx_Math" alttext="-0.26190476x^{4}1.10714286x^{3}-0.98809524x^{2}-0.35714286x1" display="inline"><mrow><mrow><mo>−</mo><mrow><mn>0.26190476</mn><mo>⁢</mo><msup><mi>x</mi><mn>4</mn></msup><mo>⁢</mo><mn>1.10714286</mn><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow></mrow><mo>−</mo><mrow><mn>0.98809524</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>−</mo><mrow><mn>0.35714286</mn><mo>⁢</mo><mi>x</mi><mo>⁢</mo><mn>1</mn></mrow></mrow></math>.</p>
+<div id="Thmrespx96.p1" class="ltx_para">
+<p class="ltx_p"><math id="Thmrespx96.p1.m1" class="ltx_Math" alttext="-0.26190476x^{4}1.10714286x^{3}-0.98809524x^{2}-0.35714286x1" display="inline"><mrow><mrow><mo>−</mo><mrow><mn>0.26190476</mn><mo>⁢</mo><msup><mi>x</mi><mn>4</mn></msup><mo>⁢</mo><mn>1.10714286</mn><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow></mrow><mo>−</mo><mrow><mn>0.98809524</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>−</mo><mrow><mn>0.35714286</mn><mo>⁢</mo><mi>x</mi><mo>⁢</mo><mn>1</mn></mrow></mrow></math>.</p>
 </div>
 </div>
 <div id="Thmexer4" class="ltx_theorem ltx_theorem_exer">
@@ -498,12 +498,12 @@ _{i})}." display="inline"><mrow><menclose notation="box"><mrow><mrow><mi>f</mi><
 <p class="ltx_p">Use a técnica de interpolação de Lagrange para encontrar o polinômio interpolador que aproxima a função<math id="Thmexer4.p1.m1" class="ltx_Math" alttext="f(x)=e^{x}" display="inline"><mrow><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><msup><mi>e</mi><mi>x</mi></msup></mrow></math> pelos pontos <math id="Thmexer4.p1.m2" class="ltx_Math" alttext="x_{1}=0" display="inline"><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow></math>, <math id="Thmexer4.p1.m3" class="ltx_Math" alttext="x_{2}=1" display="inline"><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn></mrow></math>, <math id="Thmexer4.p1.m4" class="ltx_Math" alttext="x_{3}=1.5" display="inline"><mrow><msub><mi>x</mi><mn>3</mn></msub><mo>=</mo><mn>1.5</mn></mrow></math> e <math id="Thmexer4.p1.m5" class="ltx_Math" alttext="x_{4}=2" display="inline"><mrow><msub><mi>x</mi><mn>4</mn></msub><mo>=</mo><mn>2</mn></mrow></math>.</p>
 </div>
 </div>
-<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx96">Resposta</button></div><div class="collapse" id="Thmrespx96" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
+<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx97">Resposta</button></div><div class="collapse" id="Thmrespx97" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
 <h6 class="ltx_title ltx_runin ltx_font_bold ltx_title_theorem">
 <br class="ltx_break">
 </h6>
-<div id="Thmrespx96.p1" class="ltx_para">
-<p class="ltx_p"><math id="Thmrespx96.p1.m1" class="ltx_Math" alttext="0.54x^{3}-0.15x^{2}+1.3x+1" display="inline"><mrow><mrow><mrow><mn>0.54</mn><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><mo>−</mo><mrow><mn>0.15</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mn>1.3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mn>1</mn></mrow></math>.</p>
+<div id="Thmrespx97.p1" class="ltx_para">
+<p class="ltx_p"><math id="Thmrespx97.p1.m1" class="ltx_Math" alttext="0.54x^{3}-0.15x^{2}+1.3x+1" display="inline"><mrow><mrow><mrow><mn>0.54</mn><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><mo>−</mo><mrow><mn>0.15</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mn>1.3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mn>1</mn></mrow></math>.</p>
 </div>
 </div>
 <div id="Thmexer5" class="ltx_theorem ltx_theorem_exer">
@@ -514,12 +514,12 @@ _{i})}." display="inline"><mrow><menclose notation="box"><mrow><mrow><mi>f</mi><
 <p class="ltx_p">Use a técnica de Lagrange para aproximar a função <math id="Thmexer5.p1.m1" class="ltx_Math" alttext="f(x)=\cos(x)" display="inline"><mrow><mrow><mi>f</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mi>cos</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></math> por um polinômio interpolador <math id="Thmexer5.p1.m2" class="ltx_Math" alttext="p" display="inline"><mi>p</mi></math> no intervalo <math id="Thmexer5.p1.m3" class="ltx_Math" alttext="[0,\pi]" display="inline"><mrow><mo stretchy="false">[</mo><mn>0</mn><mo>,</mo><mi>π</mi><mo stretchy="false">]</mo></mrow></math>. Escolha pontos de forma a obter <math id="Thmexer5.p1.m4" class="ltx_Math" alttext="p" display="inline"><mi>p</mi></math> que aproxime <math id="Thmexer5.p1.m5" class="ltx_Math" alttext="f" display="inline"><mi>f</mi></math> com boa precisão.</p>
 </div>
 </div>
-<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx97">Resposta</button></div><div class="collapse" id="Thmrespx97" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
+<div class="d-grid gap-2 d-md-flex justify-content-md-end"><button class="btn btn-warning" type="button" data-bs-toggle="collapse" data-bs-target="#Thmrespx98">Resposta</button></div><div class="collapse" id="Thmrespx98" style="margin-bottom: 1em; border-style: dashed; border-width: 0px 0px 1px 0px; border-color: blueviolet;">
 <h6 class="ltx_title ltx_runin ltx_font_bold ltx_title_theorem">
 <br class="ltx_break">
 </h6>
-<div id="Thmrespx97.p1" class="ltx_para">
-<p class="ltx_p">Dica: use os pontos <math id="Thmrespx97.p1.m1" class="ltx_Math" alttext="x_{i}=(i-1)\frac{\pi}{4}" display="inline"><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mrow><mrow><mo stretchy="false">(</mo><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow><mo stretchy="false">)</mo></mrow><mo>⁢</mo><mfrac><mi>π</mi><mn>4</mn></mfrac></mrow></mrow></math>, <math id="Thmrespx97.p1.m2" class="ltx_Math" alttext="i=1,2,3,4" display="inline"><mrow><mi>i</mi><mo>=</mo><mn>1,2,3,4</mn></mrow></math>.</p>
+<div id="Thmrespx98.p1" class="ltx_para">
+<p class="ltx_p">Dica: use os pontos <math id="Thmrespx98.p1.m1" class="ltx_Math" alttext="x_{i}=(i-1)\frac{\pi}{4}" display="inline"><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mrow><mrow><mo stretchy="false">(</mo><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow><mo stretchy="false">)</mo></mrow><mo>⁢</mo><mfrac><mi>π</mi><mn>4</mn></mfrac></mrow></mrow></math>, <math id="Thmrespx98.p1.m2" class="ltx_Math" alttext="i=1,2,3,4" display="inline"><mrow><mi>i</mi><mo>=</mo><mn>1,2,3,4</mn></mrow></math>.</p>
 </div>
 </div>
 </section>
@@ -562,7 +562,7 @@ _{i})}." display="inline"><mrow><menclose notation="box"><mrow><mrow><mi>f</mi><
 <div class="ltx_align_center">
 <a href="cap_interp_sec_interpoli.html" title="In Capítulo 5 Interpolação ‣ Matemática numérica I" class="ltx_ref" rel="prev"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">5.1 </span>Interpolação polinomial</span></a><a href="bib.html" title="In Matemática numérica I" class="ltx_ref" rel="bibliography"><span class="ltx_text ltx_ref_title">Referências</span></a><a href="cap_interp_sec_difdiv.html" title="In Capítulo 5 Interpolação ‣ Matemática numérica I" class="ltx_ref" rel="next"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">5.3 </span>Diferenças divididas de Newton</span></a>
 </div>
-<div class="ltx_page_logo">Generated  on Fri Nov  6 08:33:34 2026 by <a href="http://dlmf.nist.gov/LaTeXML/" class="ltx_LaTeXML_logo"><span style="letter-spacing:-0.2em; margin-right:0.1em;">L<span class="ltx_font_smallcaps" style="position:relative; bottom:2.2pt;">a</span>T<span class="ltx_font_smallcaps" style="font-size:120%;position:relative; bottom:-0.2ex;">e</span></span><span style="font-size:90%; position:relative; bottom:-0.2ex;">XML</span><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==" alt="Mascot Sammy"></a>
+<div class="ltx_page_logo">Generated  on Wed Dec  2 10:52:31 2026 by <a href="http://dlmf.nist.gov/LaTeXML/" class="ltx_LaTeXML_logo"><span style="letter-spacing:-0.2em; margin-right:0.1em;">L<span class="ltx_font_smallcaps" style="position:relative; bottom:2.2pt;">a</span>T<span class="ltx_font_smallcaps" style="font-size:120%;position:relative; bottom:-0.2ex;">e</span></span><span style="font-size:90%; position:relative; bottom:-0.2ex;">XML</span><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==" alt="Mascot Sammy"></a>
 </div></footer><p><a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br />Este texto é disponibilizado nos termos da Licença <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/deed.pt_BR">Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional</a>. Ícones e elementos gráficos podem estar sujeitos a condições adicionais.</p>
 </div>
 <div class="card mb-1 bg-light" id="rodape">
